@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1400" width="100%" height="100%">
+  <defs>
+    <linearGradient id="parchmentGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EDE0B8"/>
+      <stop offset="50%" stop-color="#DECAA0"/>
+      <stop offset="100%" stop-color="#CBB582"/>
+    </linearGradient>
+    <linearGradient id="skyHaze" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C4D7E2"/>
+      <stop offset="100%" stop-color="#EDF4F7"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1000" height="1400" fill="#FFFFFF" stroke="#D5D5D5" stroke-width="1"/>
+  <rect x="28.0" y="24.0" width="944.0" height="1352.0" fill="url(#skyHaze)" stroke="#141414" stroke-width="2.5"/>
+  <polygon points="500.0,210 108,1206 892,1206" fill="none" stroke="#5E7B8C" stroke-width="1.5" stroke-dasharray="8 6"/>
+  <text x="500.0" y="115" text-anchor="middle" font-family="Georgia, serif" font-weight="900" font-size="50" fill="#F2B233" stroke="#2D1606" stroke-width="2.5">RANI DAN RAHASIA</text>
+  <text x="500.0" y="173" text-anchor="middle" font-family="Georgia, serif" font-weight="900" font-size="50" fill="#F2B233" stroke="#2D1606" stroke-width="2.5">KERANJANG BAMBU</text>
+  <rect x="280.0" y="1208" width="440" height="144" rx="16" fill="#F7EED3" stroke="#181818" stroke-width="2.5"/>
+  <text x="500.0" y="1246" text-anchor="middle" font-family="Georgia, serif" font-weight="800" font-size="20" fill="#181818">PENGANTAR SENI, DESAIN, DAN KRIYA</text>
+  <text x="500.0" y="1280" text-anchor="middle" font-family="Trebuchet MS, sans-serif" font-weight="700" font-size="14" fill="#362412">Penyusun: [Nama Penyusun]</text>
+  <text x="500.0" y="1300" text-anchor="middle" font-family="Trebuchet MS, sans-serif" font-weight="700" font-size="14" fill="#362412">Mata Pelajaran: Dasar-Dasar Seni Rupa &amp; Kriya</text>
+  <text x="500.0" y="1320" text-anchor="middle" font-family="Trebuchet MS, sans-serif" font-weight="700" font-size="14" fill="#362412">Kelas: X SMK Kriya (Fase E)</text>
+  <text x="500.0" y="718.0" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#4A6274" opacity="0.85">[Pyramid Cover] Rani (4 kepala, seragam bengkel kriya) &amp; Pak Darto di depan bengkel</text>
+  <text x="500.0" y="736.0" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#4A6274" opacity="0.85">bambu; bayangan raksasa keranjang anyaman &amp; motif Toraja di langit kabut biru</text>
+</svg>

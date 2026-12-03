@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1400" width="100%" height="100%">
+  <defs>
+    <linearGradient id="parchmentGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EDE0B8"/>
+      <stop offset="50%" stop-color="#DECAA0"/>
+      <stop offset="100%" stop-color="#CBB582"/>
+    </linearGradient>
+    <linearGradient id="skyHaze" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C4D7E2"/>
+      <stop offset="100%" stop-color="#EDF4F7"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1000" height="1400" fill="#FFFFFF" stroke="#D5D5D5" stroke-width="1"/>
+  <rect x="56.0" y="76.0" width="436.0" height="401.3" fill="url(#skyHaze)" stroke="#141414" stroke-width="2.5"/>
+  <text x="274.0" y="266.7" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#4A6274" opacity="0.85">[Medium] Pak Darto mengangguk bangga</text>
+  <text x="274.0" y="284.7" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#4A6274" opacity="0.85">dan memberi tantangan proyek mini ke</text>
+  <text x="274.0" y="302.7" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#4A6274" opacity="0.85">Rani</text>
+  <g class="balloon-oval">
+  <ellipse cx="274.0" cy="172.3" rx="128.8" ry="59.0" fill="#FFFFFF" stroke="#141414" stroke-width="2"/>
+  <path d="M 266.0,227.3 Q 270.0,243.3 260.0,255.3 Q 280.0,241.3 284.0,227.3" fill="#FFFFFF" stroke="#141414" stroke-width="1.8"/>
+  <ellipse cx="274.0" cy="172.3" rx="126.8" ry="57.0" fill="#FFFFFF"/>
+  <text x="274.0" y="161.9" text-anchor="middle" font-family="Trebuchet MS, Comic Sans MS, Arial, sans-serif" font-size="11.5" fill="#141414"><tspan font-weight="600">BETUL!</tspan><tspan font-weight="600"> AYO</tspan><tspan font-weight="600"> BUKTIKAN</tspan></text>
+<text x="274.0" y="176.4" text-anchor="middle" font-family="Trebuchet MS, Comic Sans MS, Arial, sans-serif" font-size="11.5" fill="#141414"><tspan font-weight="600">ALURNYA:</tspan><tspan font-weight="800" font-style="italic"> IDE</tspan><tspan font-weight="800" font-style="italic"> →</tspan><tspan font-weight="800" font-style="italic"> RANCANGAN</tspan></text>
+<text x="274.0" y="190.9" text-anchor="middle" font-family="Trebuchet MS, Comic Sans MS, Arial, sans-serif" font-size="11.5" fill="#141414"><tspan font-weight="800" font-style="italic">→</tspan><tspan font-weight="800" font-style="italic"> PRODUK</tspan><tspan font-weight="800" font-style="italic"> JADI</tspan><tspan font-weight="600"> !</tspan></text>
+</g>
+  <rect x="508.0" y="76.0" width="436.0" height="401.3" fill="url(#skyHaze)" stroke="#141414" stroke-width="2.5"/>
+  <text x="726.0" y="266.7" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#4A6274" opacity="0.85">[Close] Rani mengamati motif ukiran</text>
+  <text x="726.0" y="284.7" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#4A6274" opacity="0.85">Toraja &amp; tenun Sengkang mencari</text>
+  <text x="726.0" y="302.7" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#4A6274" opacity="0.85">inspirasi</text>
+  <g class="caption-flashback">
+  <rect x="724.0" y="413.3" width="210.0" height="54.0" rx="4" ry="4" fill="#FFF5B8" stroke="#181818" stroke-width="1.8"/>
+  <text x="829.0" y="436.3" text-anchor="middle" font-family="Trebuchet MS, Comic Sans MS, Arial, sans-serif" font-size="13" fill="#141414"><tspan font-weight="600">TAHAP</tspan><tspan font-weight="600"> 1:</tspan><tspan font-weight="800" font-style="italic"> IDE</tspan><tspan font-weight="600"> (INSPIRASI</tspan><tspan font-weight="600"> SENI</tspan></text>
+<text x="829.0" y="453.3" text-anchor="middle" font-family="Trebuchet MS, Comic Sans MS, Arial, sans-serif" font-size="13" fill="#141414"><tspan font-weight="600">LOKAL).</tspan></text>
+</g>
+  <g class="balloon-oval">
+  <ellipse cx="726.0" cy="172.3" rx="128.8" ry="59.0" fill="#FFFFFF" stroke="#141414" stroke-width="2"/>
+  <path d="M 718.0,227.3 Q 722.0,243.3 712.0,255.3 Q 732.0,241.3 736.0,227.3" fill="#FFFFFF" stroke="#141414" stroke-width="1.8"/>
+  <ellipse cx="726.0" cy="172.3" rx="126.8" ry="57.0" fill="#FFFFFF"/>
+  <text x="726.0" y="161.9" text-anchor="middle" font-family="Trebuchet MS, Comic Sans MS, Arial, sans-serif" font-size="11.5" fill="#141414"><tspan font-weight="600">AKU</tspan><tspan font-weight="600"> MAU</tspan><tspan font-weight="600"> BIKIN</tspan><tspan font-weight="600"> WADAH</tspan><tspan font-weight="600"> ALAT</tspan></text>
+<text x="726.0" y="176.4" text-anchor="middle" font-family="Trebuchet MS, Comic Sans MS, Arial, sans-serif" font-size="11.5" fill="#141414"><tspan font-weight="600">TULIS</tspan><tspan font-weight="600"> DARI</tspan><tspan font-weight="600"> BAMBU</tspan><tspan font-weight="600"> DENGAN</tspan></text>
+<text x="726.0" y="190.9" text-anchor="middle" font-family="Trebuchet MS, Comic Sans MS, Arial, sans-serif" font-size="11.5" fill="#141414"><tspan font-weight="800" font-style="italic">MOTIF</tspan><tspan font-weight="800" font-style="italic"> TENUN</tspan><tspan font-weight="800" font-style="italic"> SULAWESI</tspan><tspan font-weight="600"> !</tspan></text>
+</g>
+  <rect x="56.0" y="499.3" width="436.0" height="401.3" fill="url(#skyHaze)" stroke="#141414" stroke-width="2.5"/>
+  <text x="274.0" y="699.0" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#4A6274" opacity="0.85">[High 3/4] Rani menggambar sketsa</text>
+  <text x="274.0" y="717.0" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#4A6274" opacity="0.85">rancangan dengan ukuran &amp; irama pola</text>
+  <g class="caption-flashback">
+  <rect x="272.0" y="836.7" width="210.0" height="54.0" rx="4" ry="4" fill="#FFF5B8" stroke="#181818" stroke-width="1.8"/>
+  <text x="377.0" y="859.7" text-anchor="middle" font-family="Trebuchet MS, Comic Sans MS, Arial, sans-serif" font-size="13" fill="#141414"><tspan font-weight="600">TAHAP</tspan><tspan font-weight="600"> 2:</tspan><tspan font-weight="800" font-style="italic"> RANCANGAN</tspan><tspan font-weight="600"> (PROSES</tspan></text>
+<text x="377.0" y="876.7" text-anchor="middle" font-family="Trebuchet MS, Comic Sans MS, Arial, sans-serif" font-size="13" fill="#141414"><tspan font-weight="600">DESAIN).</tspan></text>
+</g>
+  <g class="balloon-oval">
+  <ellipse cx="274.0" cy="595.7" rx="107.8" ry="74.0" fill="#FFFFFF" stroke="#141414" stroke-width="2"/>
+  <path d="M 266.0,665.7 Q 270.0,681.7 260.0,693.7 Q 280.0,679.7 284.0,665.7" fill="#FFFFFF" stroke="#141414" stroke-width="1.8"/>
+  <ellipse cx="274.0" cy="595.7" rx="105.8" ry="72.0" fill="#FFFFFF"/>
+  <text x="274.0" y="578.1" text-anchor="middle" font-family="Trebuchet MS, Comic Sans MS, Arial, sans-serif" font-size="11.5" fill="#141414"><tspan font-weight="600">TINGGINYA</tspan><tspan font-weight="600"> 15</tspan><tspan font-weight="600"> CM,</tspan></text>
+<text x="274.0" y="592.6" text-anchor="middle" font-family="Trebuchet MS, Comic Sans MS, Arial, sans-serif" font-size="11.5" fill="#141414"><tspan font-weight="600">DIAMETER</tspan><tspan font-weight="600"> 10</tspan><tspan font-weight="600"> CM</tspan><tspan font-weight="600"> BIAR</tspan></text>
+<text x="274.0" y="607.1" text-anchor="middle" font-family="Trebuchet MS, Comic Sans MS, Arial, sans-serif" font-size="11.5" fill="#141414"><tspan font-weight="800" font-style="italic">PROPORSI</tspan><tspan font-weight="600"> DAN</tspan></text>
+<text x="274.0" y="621.6" text-anchor="middle" font-family="Trebuchet MS, Comic Sans MS, Arial, sans-serif" font-size="11.5" fill="#141414"><tspan font-weight="800" font-style="italic">KESEIMBANGAN</tspan><tspan font-weight="600"> PAS!</tspan></text>
+</g>
+  <rect x="508.0" y="499.3" width="436.0" height="401.3" fill="url(#skyHaze)" stroke="#141414" stroke-width="2.5"/>
+  <text x="726.0" y="699.0" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#4A6274" opacity="0.85">[Close] Pak Darto memeriksa sketsa Rani</text>
+  <text x="726.0" y="717.0" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#4A6274" opacity="0.85">dengan senyum puas</text>
+  <g class="balloon-oval">
+  <ellipse cx="726.0" cy="595.7" rx="128.8" ry="74.0" fill="#FFFFFF" stroke="#141414" stroke-width="2"/>
+  <path d="M 718.0,665.7 Q 722.0,681.7 712.0,693.7 Q 732.0,679.7 736.0,665.7" fill="#FFFFFF" stroke="#141414" stroke-width="1.8"/>
+  <ellipse cx="726.0" cy="595.7" rx="126.8" ry="72.0" fill="#FFFFFF"/>
+  <text x="726.0" y="578.1" text-anchor="middle" font-family="Trebuchet MS, Comic Sans MS, Arial, sans-serif" font-size="11.5" fill="#141414"><tspan font-weight="800" font-style="italic">RANCANGAN</tspan><tspan font-weight="600"> MANTAP!</tspan></text>
+<text x="726.0" y="592.6" text-anchor="middle" font-family="Trebuchet MS, Comic Sans MS, Arial, sans-serif" font-size="11.5" fill="#141414"><tspan font-weight="600">SEKARANG</tspan><tspan font-weight="600"> KITA</tspan><tspan font-weight="600"> WUJUDKAN</tspan></text>
+<text x="726.0" y="607.1" text-anchor="middle" font-family="Trebuchet MS, Comic Sans MS, Arial, sans-serif" font-size="11.5" fill="#141414"><tspan font-weight="600">LEWAT</tspan><tspan font-weight="800" font-style="italic"> KETERAMPILAN</tspan><tspan font-weight="800" font-style="italic"> KRIYA</tspan></text>
+<text x="726.0" y="621.6" text-anchor="middle" font-family="Trebuchet MS, Comic Sans MS, Arial, sans-serif" font-size="11.5" fill="#141414"><tspan font-weight="600">!</tspan></text>
+</g>
+  <rect x="56.0" y="922.7" width="436.0" height="401.3" fill="url(#skyHaze)" stroke="#141414" stroke-width="2.5"/>
+  <text x="274.0" y="1122.4" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#4A6274" opacity="0.85">[Action] Rani memilih bilah bambu halus</text>
+  <text x="274.0" y="1140.4" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#4A6274" opacity="0.85">dan bilah berwarna gelap</text>
+  <g class="balloon-oval">
+  <ellipse cx="274.0" cy="1019.0" rx="120.4" ry="59.0" fill="#FFFFFF" stroke="#141414" stroke-width="2"/>
+  <path d="M 266.0,1074.0 Q 270.0,1090.0 260.0,1102.0 Q 280.0,1088.0 284.0,1074.0" fill="#FFFFFF" stroke="#141414" stroke-width="1.8"/>
+  <ellipse cx="274.0" cy="1019.0" rx="118.4" ry="57.0" fill="#FFFFFF"/>
+  <text x="274.0" y="1008.6" text-anchor="middle" font-family="Trebuchet MS, Comic Sans MS, Arial, sans-serif" font-size="11.5" fill="#141414"><tspan font-weight="600">BILAH</tspan><tspan font-weight="600"> TERANG</tspan><tspan font-weight="600"> DAN</tspan><tspan font-weight="600"> GELAP</tspan></text>
+<text x="274.0" y="1023.1" text-anchor="middle" font-family="Trebuchet MS, Comic Sans MS, Arial, sans-serif" font-size="11.5" fill="#141414"><tspan font-weight="600">INI</tspan><tspan font-weight="600"> BAKAL</tspan><tspan font-weight="600"> BIKIN</tspan><tspan font-weight="800" font-style="italic"> IRAMA</tspan></text>
+<text x="274.0" y="1037.6" text-anchor="middle" font-family="Trebuchet MS, Comic Sans MS, Arial, sans-serif" font-size="11.5" fill="#141414"><tspan font-weight="600">POLA</tspan><tspan font-weight="600"> YANG</tspan><tspan font-weight="600"> KEREN!</tspan></text>
+</g>
+  <rect x="508.0" y="922.7" width="436.0" height="401.3" fill="url(#skyHaze)" stroke="#141414" stroke-width="2.5"/>
+  <text x="726.0" y="1122.4" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#4A6274" opacity="0.85">[Over-Shoulder] Rani bersiap mulai</text>
+  <text x="726.0" y="1140.4" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#4A6274" opacity="0.85">menganyam sambil memegang rautan bambu</text>
+  <g class="balloon-oval">
+  <ellipse cx="726.0" cy="1019.0" rx="112.0" ry="59.0" fill="#FFFFFF" stroke="#141414" stroke-width="2"/>
+  <path d="M 718.0,1074.0 Q 722.0,1090.0 712.0,1102.0 Q 732.0,1088.0 736.0,1074.0" fill="#FFFFFF" stroke="#141414" stroke-width="1.8"/>
+  <ellipse cx="726.0" cy="1019.0" rx="110.0" ry="57.0" fill="#FFFFFF"/>
+  <text x="726.0" y="1008.6" text-anchor="middle" font-family="Trebuchet MS, Comic Sans MS, Arial, sans-serif" font-size="11.5" fill="#141414"><tspan font-weight="600">SIAP,</tspan><tspan font-weight="600"> PAK!</tspan><tspan font-weight="600"> MARI</tspan><tspan font-weight="600"> KITA</tspan></text>
+<text x="726.0" y="1023.1" text-anchor="middle" font-family="Trebuchet MS, Comic Sans MS, Arial, sans-serif" font-size="11.5" fill="#141414"><tspan font-weight="600">UBAH</tspan><tspan font-weight="600"> SKETSA</tspan><tspan font-weight="600"> INI</tspan><tspan font-weight="600"> JADI</tspan></text>
+<text x="726.0" y="1037.6" text-anchor="middle" font-family="Trebuchet MS, Comic Sans MS, Arial, sans-serif" font-size="11.5" fill="#141414"><tspan font-weight="800" font-style="italic">PRODUK</tspan><tspan font-weight="800" font-style="italic"> JADI</tspan><tspan font-weight="600"> !</tspan></text>
+</g>
+  <g class="page-medallion">
+  <circle cx="28.0" cy="700.0" r="18" fill="#D5B15B" stroke="#6E521B" stroke-width="2"/>
+  <circle cx="28.0" cy="700.0" r="14" fill="#FFFDF7" stroke="#8C6B28" stroke-width="1.2"/>
+  <text x="28.0" y="704.5" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="13" font-weight="700" fill="#231A0B">8</text>
+</g>
+</svg>

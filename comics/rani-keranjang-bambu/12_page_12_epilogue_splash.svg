@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1400" width="100%" height="100%">
+  <defs>
+    <linearGradient id="parchmentGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EDE0B8"/>
+      <stop offset="50%" stop-color="#DECAA0"/>
+      <stop offset="100%" stop-color="#CBB582"/>
+    </linearGradient>
+    <linearGradient id="skyHaze" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C4D7E2"/>
+      <stop offset="100%" stop-color="#EDF4F7"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1000" height="1400" fill="#FFFFFF" stroke="#D5D5D5" stroke-width="1"/>
+  <rect x="56.0" y="76.0" width="888.0" height="1248.0" fill="url(#skyHaze)" stroke="#141414" stroke-width="2.5"/>
+  <rect x="80.0" y="749.9" width="269.3" height="449.3" rx="10" fill="#FFF5B8" stroke="#181818" stroke-width="2.2"/>
+  <rect x="80.0" y="749.9" width="269.3" height="38" rx="10" fill="#EAB86E" stroke="#181818" stroke-width="2"/>
+  <text x="214.7" y="774.9" text-anchor="middle" font-family="Georgia, serif" font-weight="800" font-size="16" fill="#2A160B">1. BEDA INTI</text>
+  <text x="94.0" y="815.9" font-family="Trebuchet MS, sans-serif" font-weight="600" font-size="13" fill="#181818">• SENI: Ekspresi rasa &amp; gagasan</text>
+  <text x="94.0" y="833.9" font-family="Trebuchet MS, sans-serif" font-weight="600" font-size="13" fill="#181818">bebas.</text>
+  <text x="94.0" y="861.9" font-family="Trebuchet MS, sans-serif" font-weight="600" font-size="13" fill="#181818">• DESAIN: Perencanaan solusi &amp;</text>
+  <text x="94.0" y="879.9" font-family="Trebuchet MS, sans-serif" font-weight="600" font-size="13" fill="#181818">fungsi.</text>
+  <text x="94.0" y="907.9" font-family="Trebuchet MS, sans-serif" font-weight="600" font-size="13" fill="#181818">• KRIYA: Keterampilan tangan</text>
+  <text x="94.0" y="925.9" font-family="Trebuchet MS, sans-serif" font-weight="600" font-size="13" fill="#181818">jadi produk.</text>
+  <text x="94.0" y="953.9" font-family="Trebuchet MS, sans-serif" font-weight="600" font-size="13" fill="#181818">• KLASIFIKASI: Fungsional vs</text>
+  <text x="94.0" y="971.9" font-family="Trebuchet MS, sans-serif" font-weight="600" font-size="13" fill="#181818">Dekoratif.</text>
+  <rect x="365.3" y="749.9" width="269.3" height="449.3" rx="10" fill="#E3F2FD" stroke="#181818" stroke-width="2.2"/>
+  <rect x="365.3" y="749.9" width="269.3" height="38" rx="10" fill="#EAB86E" stroke="#181818" stroke-width="2"/>
+  <text x="500.0" y="774.9" text-anchor="middle" font-family="Georgia, serif" font-weight="800" font-size="16" fill="#2A160B">2. 9 UNSUR &amp; PRINSIP</text>
+  <text x="379.3" y="815.9" font-family="Trebuchet MS, sans-serif" font-weight="600" font-size="13" fill="#181818">• 5 UNSUR: Garis, Bentuk,</text>
+  <text x="379.3" y="833.9" font-family="Trebuchet MS, sans-serif" font-weight="600" font-size="13" fill="#181818">Warna, Tekstur, Ruang.</text>
+  <text x="379.3" y="861.9" font-family="Trebuchet MS, sans-serif" font-weight="600" font-size="13" fill="#181818">• 4 PRINSIP: Keseimbangan,</text>
+  <text x="379.3" y="879.9" font-family="Trebuchet MS, sans-serif" font-weight="600" font-size="13" fill="#181818">Proporsi, Irama, Kesatuan.</text>
+  <rect x="650.7" y="749.9" width="269.3" height="449.3" rx="10" fill="#E8F5E9" stroke="#181818" stroke-width="2.2"/>
+  <rect x="650.7" y="749.9" width="269.3" height="38" rx="10" fill="#EAB86E" stroke="#181818" stroke-width="2"/>
+  <text x="785.3" y="774.9" text-anchor="middle" font-family="Georgia, serif" font-weight="800" font-size="16" fill="#2A160B">3. KETERKAITAN ALUR</text>
+  <text x="664.7" y="815.9" font-family="Trebuchet MS, sans-serif" font-weight="600" font-size="13" fill="#181818">• IDE (inspirasi rasa/budaya</text>
+  <text x="664.7" y="833.9" font-family="Trebuchet MS, sans-serif" font-weight="600" font-size="13" fill="#181818">lokal)</text>
+  <text x="664.7" y="861.9" font-family="Trebuchet MS, sans-serif" font-weight="600" font-size="13" fill="#181818">→ RANCANGAN (sketsa &amp; prinsip</text>
+  <text x="664.7" y="879.9" font-family="Trebuchet MS, sans-serif" font-weight="600" font-size="13" fill="#181818">desain)</text>
+  <text x="664.7" y="907.9" font-family="Trebuchet MS, sans-serif" font-weight="600" font-size="13" fill="#181818">→ PRODUK JADI (keterampilan</text>
+  <text x="664.7" y="925.9" font-family="Trebuchet MS, sans-serif" font-weight="600" font-size="13" fill="#181818">kriya nyata).</text>
+  <text x="500.0" y="416.4" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#4A6274" opacity="0.85">[Epilogue Infographic] Rani &amp; Pak Darto melambai di depan bengkel bambu berkabut</text>
+  <text x="500.0" y="434.4" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#4A6274" opacity="0.85">sejuk; 3 kartu infografis ringkasan konsep di bagian bawah</text>
+  <g class="caption-scroll">
+  <path d="M 58.0,66.0 Q 176.0,70.0 296.0,66.0 C 314.0,74.0 302.0,105.5 300.0,145.0 Q 176.0,141.0 54.0,145.0 C 38.0,135.0 50.0,97.6 58.0,66.0 Z" fill="#F2D29B" stroke="#181818" stroke-width="2"/>
+  <text x="176.0" y="92.0" text-anchor="middle" font-family="Trebuchet MS, Comic Sans MS, Arial, sans-serif" font-size="13" fill="#141414"><tspan font-weight="600">RINGKASAN</tspan><tspan font-weight="600"> PETUALANGAN:</tspan></text>
+<text x="176.0" y="110.0" text-anchor="middle" font-family="Trebuchet MS, Comic Sans MS, Arial, sans-serif" font-size="13" fill="#141414"><tspan font-weight="600">RAHASIA</tspan><tspan font-weight="600"> DI</tspan><tspan font-weight="600"> BALIK</tspan><tspan font-weight="600"> SETIAP</tspan></text>
+<text x="176.0" y="128.0" text-anchor="middle" font-family="Trebuchet MS, Comic Sans MS, Arial, sans-serif" font-size="13" fill="#141414"><tspan font-weight="600">KARYA.</tspan></text>
+</g>
+  <g class="caption-end-stamp">
+  <rect x="840.0" y="1298.0" width="112" height="34" fill="#F3E574" stroke="#181818" stroke-width="2.2"/>
+  <text x="896.0" y="1321.0" text-anchor="middle" font-family="Trebuchet MS, Arial, sans-serif" font-weight="800" font-style="italic" font-size="17" fill="#111111">THE END</text>
+</g>
+  <g class="balloon-oval">
+  <ellipse cx="695.4" cy="350.6" rx="158.2" ry="44.0" fill="#FFFFFF" stroke="#141414" stroke-width="2"/>
+  <path d="M 687.4,390.6 Q 691.4,406.6 681.4,418.6 Q 701.4,404.6 705.4,390.6" fill="#FFFFFF" stroke="#141414" stroke-width="1.8"/>
+  <ellipse cx="695.4" cy="350.6" rx="156.2" ry="42.0" fill="#FFFFFF"/>
+  <text x="695.4" y="347.4" text-anchor="middle" font-family="Trebuchet MS, Comic Sans MS, Arial, sans-serif" font-size="11.5" fill="#141414"><tspan font-weight="600">TERIMA</tspan><tspan font-weight="600"> KASIH,</tspan><tspan font-weight="600"> PAK</tspan><tspan font-weight="600"> DARTO!</tspan><tspan font-weight="600"> SETIAP</tspan></text>
+<text x="695.4" y="361.9" text-anchor="middle" font-family="Trebuchet MS, Comic Sans MS, Arial, sans-serif" font-size="11.5" fill="#141414"><tspan font-weight="600">ANYAMAN</tspan><tspan font-weight="600"> TERNYATA</tspan><tspan font-weight="600"> PENUH</tspan><tspan font-weight="800" font-style="italic"> ILMU</tspan><tspan font-weight="600"> !</tspan></text>
+</g>
+  <g class="page-medallion">
+  <circle cx="28.0" cy="700.0" r="18" fill="#D5B15B" stroke="#6E521B" stroke-width="2"/>
+  <circle cx="28.0" cy="700.0" r="14" fill="#FFFDF7" stroke="#8C6B28" stroke-width="1.2"/>
+  <text x="28.0" y="704.5" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="13" font-weight="700" fill="#231A0B">12</text>
+</g>
+</svg>
