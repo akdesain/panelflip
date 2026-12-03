@@ -1,0 +1,143 @@
+{
+  "brand": {
+    "name": "PanelFlip",
+    "tagline": "Modern Zero-Ad Comic & Flipbook Platform",
+    "version": "1.0.0"
+  },
+  "comics": [
+    {
+      "id": "kutukan-kertas-rata",
+      "title": "Kutukan Kertas Rata & Misteri 7 Dimensi",
+      "subtitle": "Komik Edukasi BIM & Konstruksi (DPIB)",
+      "author": "Studio Komik Vokasi",
+      "category": "Sci-Fi Edukasi",
+      "tags": [
+        "BIM",
+        "DPIB",
+        "3D",
+        "Arsitektur"
+      ],
+      "direction": "ltr",
+      "defaultMode": "flip",
+      "year": "2026",
+      "accent": "#6366F1",
+      "description": "Pak Guru bersama Rani, Nadia, dan Dimas memecahkan misteri bentrokan desain bangunan 2D menuju keajaiban model 3D hingga 7D BIM.",
+      "cover": "./comics/kutukan-kertas-rata/01_cover.jpg",
+      "pages": [
+        {
+          "src": "./comics/kutukan-kertas-rata/01_cover.jpg",
+          "label": "Sampul"
+        },
+        {
+          "src": "./comics/kutukan-kertas-rata/02_masalah.jpg",
+          "label": "Hal. 2 — Masalah Kertas 2D"
+        },
+        {
+          "src": "./comics/kutukan-kertas-rata/03_bim3d.jpg",
+          "label": "Hal. 3 — Kebangkitan BIM 3D"
+        },
+        {
+          "src": "./comics/kutukan-kertas-rata/04_beban.jpg",
+          "label": "Bonus — Seri 3 Beban Struktur"
+        }
+      ]
+    },
+    {
+      "id": "rani-keranjang-bambu",
+      "title": "Rani dan Rahasia Keranjang Bambu",
+      "subtitle": "Pengantar Seni, Desain, dan Kriya",
+      "author": "SMK Kriya Studio",
+      "category": "Petualangan Kriya",
+      "tags": [
+        "Kriya",
+        "Anyaman",
+        "Seni Rupa",
+        "12 Halaman"
+      ],
+      "direction": "ltr",
+      "defaultMode": "flip",
+      "year": "2026",
+      "accent": "#F59E0B",
+      "description": "Perjalanan Rani belajar unsur dasar rupa, prinsip desain, hingga merancang produk kriya anyaman bambu bersama Pak Darto (12 halaman vektor interaktif).",
+      "cover": "./comics/rani-keranjang-bambu/01_page_1_cover.svg",
+      "pages": [
+        {
+          "src": "./comics/rani-keranjang-bambu/01_page_1_cover.svg",
+          "label": "Hal. 1 — Cover"
+        },
+        {
+          "src": "./comics/rani-keranjang-bambu/02_page_2_story_2_1_2.svg",
+          "label": "Hal. 2 — Pembuka di Kelas"
+        },
+        {
+          "src": "./comics/rani-keranjang-bambu/03_page_3_story_1_2_2.svg",
+          "label": "Hal. 3 — Seni, Desain & Kriya"
+        },
+        {
+          "src": "./comics/rani-keranjang-bambu/04_page_4_grid_3x2.svg",
+          "label": "Hal. 4 — Unsur Dasar (Bag. 1)"
+        },
+        {
+          "src": "./comics/rani-keranjang-bambu/05_page_5_story_2_1_2.svg",
+          "label": "Hal. 5 — Unsur Dasar (Bag. 2)"
+        },
+        {
+          "src": "./comics/rani-keranjang-bambu/06_page_6_story_2_2_1.svg",
+          "label": "Hal. 6 — 4 Prinsip Desain"
+        },
+        {
+          "src": "./comics/rani-keranjang-bambu/07_page_7_story_1_2_2.svg",
+          "label": "Hal. 7 — Karakteristik & Fungsi"
+        },
+        {
+          "src": "./comics/rani-keranjang-bambu/08_page_8_grid_3x2.svg",
+          "label": "Hal. 8 — Ide ke Rancangan"
+        },
+        {
+          "src": "./comics/rani-keranjang-bambu/09_page_9_vignette_top.svg",
+          "label": "Hal. 9 — Rancangan ke Produk"
+        },
+        {
+          "src": "./comics/rani-keranjang-bambu/10_page_10_story_1_2_1.svg",
+          "label": "Hal. 10 — Fungsional vs Dekoratif"
+        },
+        {
+          "src": "./comics/rani-keranjang-bambu/11_page_11_story_2_2_1.svg",
+          "label": "Hal. 11 — Refleksi Pembaca"
+        },
+        {
+          "src": "./comics/rani-keranjang-bambu/12_page_12_epilogue_splash.svg",
+          "label": "Hal. 12 — Epilog & Ringkasan"
+        }
+      ]
+    },
+    {
+      "id": "anyaman-sari-preview",
+      "title": "Anyaman Sari: Jejak Serat Nusantara",
+      "subtitle": "Edisi Karakter & Adegan Pemantik",
+      "author": "Studio Komik Vokasi",
+      "category": "Budaya & Kriya",
+      "tags": [
+        "Karakter Sheet",
+        "Anyaman",
+        "Preview"
+      ],
+      "direction": "ltr",
+      "defaultMode": "slide",
+      "year": "2026",
+      "accent": "#10B981",
+      "description": "Cuplikan perdana komik Anyaman Sari lengkap dengan lembar desain karakter dan adegan pemantik visual resolusi tinggi.",
+      "cover": "./comics/anyaman-sari-preview/02_pemantik.jpg",
+      "pages": [
+        {
+          "src": "./comics/anyaman-sari-preview/01_character_sheet.jpg",
+          "label": "Lembar Desain Karakter"
+        },
+        {
+          "src": "./comics/anyaman-sari-preview/02_pemantik.jpg",
+          "label": "Halaman Pemantik"
+        }
+      ]
+    }
+  ]
+}
