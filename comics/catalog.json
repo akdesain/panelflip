@@ -7,38 +7,336 @@
   "comics": [
     {
       "id": "kutukan-kertas-rata",
-      "title": "Kutukan Kertas Rata & Misteri 7 Dimensi",
-      "subtitle": "Komik Edukasi BIM & Konstruksi (DPIB)",
+      "title": "Kutukan Kertas Rata & Misteri 7 Dimensi (Seri 1)",
+      "subtitle": "Edisi BIM Dasar • Kelas XI DPIB",
       "author": "Studio Komik Vokasi",
-      "category": "Sci-Fi Edukasi",
+      "category": "Seri Komik BIM",
       "tags": [
         "BIM",
         "DPIB",
-        "3D",
-        "Arsitektur"
+        "3D–7D",
+        "Seri 1"
       ],
       "direction": "ltr",
       "defaultMode": "flip",
       "year": "2026",
       "accent": "#6366F1",
-      "description": "Pak Guru bersama Rani, Nadia, dan Dimas memecahkan misteri bentrokan desain bangunan 2D menuju keajaiban model 3D hingga 7D BIM.",
-      "cover": "./comics/kutukan-kertas-rata/01_cover.jpg",
+      "description": "Pak Guru bersama Rani, Nadia, dan Dimas memecahkan kutukan gambar 2D terpisah menuju keajaiban BIM 3D hingga 7D secara lengkap (9 halaman).",
+      "cover": "./comics/kutukan-kertas-rata/s1_01.jpg",
       "pages": [
         {
-          "src": "./comics/kutukan-kertas-rata/01_cover.jpg",
-          "label": "Sampul"
+          "src": "./comics/kutukan-kertas-rata/s1_01.jpg",
+          "label": "Hal. 1"
         },
         {
-          "src": "./comics/kutukan-kertas-rata/02_masalah.jpg",
-          "label": "Hal. 2 — Masalah Kertas 2D"
+          "src": "./comics/kutukan-kertas-rata/s1_02.jpg",
+          "label": "Hal. 2"
         },
         {
-          "src": "./comics/kutukan-kertas-rata/03_bim3d.jpg",
-          "label": "Hal. 3 — Kebangkitan BIM 3D"
+          "src": "./comics/kutukan-kertas-rata/s1_03.jpg",
+          "label": "Hal. 3"
         },
         {
-          "src": "./comics/kutukan-kertas-rata/04_beban.jpg",
-          "label": "Bonus — Seri 3 Beban Struktur"
+          "src": "./comics/kutukan-kertas-rata/s1_04.jpg",
+          "label": "Hal. 4"
+        },
+        {
+          "src": "./comics/kutukan-kertas-rata/s1_05.jpg",
+          "label": "Hal. 5"
+        },
+        {
+          "src": "./comics/kutukan-kertas-rata/s1_06.jpg",
+          "label": "Hal. 6"
+        },
+        {
+          "src": "./comics/kutukan-kertas-rata/s1_07.jpg",
+          "label": "Hal. 7"
+        },
+        {
+          "src": "./comics/kutukan-kertas-rata/s1_08.jpg",
+          "label": "Hal. 8"
+        },
+        {
+          "src": "./comics/kutukan-kertas-rata/s1_09.jpg",
+          "label": "Hal. 9"
+        }
+      ]
+    },
+    {
+      "id": "bim-seri-2a-lantai-satu",
+      "title": "Rumah Ajaib dari Nol: Misi Lantai Satu! (Seri 2A)",
+      "subtitle": "Seri 2A • Arsitektur Revit",
+      "author": "Studio Komik Vokasi",
+      "category": "Seri Komik BIM",
+      "tags": [
+        "BIM",
+        "Revit",
+        "Arsitektur",
+        "Seri 2A"
+      ],
+      "direction": "ltr",
+      "defaultMode": "flip",
+      "year": "2026",
+      "accent": "#0EA5E9",
+      "description": "Membangun model rumah 1 lantai dari nol di Revit: Project Units, dinding presisi, atap miring, serta pintu dan jendela sehat.",
+      "cover": "./comics/bim-seri-2a-lantai-satu/s2a_01.jpg",
+      "pages": [
+        {
+          "src": "./comics/bim-seri-2a-lantai-satu/s2a_01.jpg",
+          "label": "Hal. 1"
+        },
+        {
+          "src": "./comics/bim-seri-2a-lantai-satu/s2a_02.jpg",
+          "label": "Hal. 2"
+        },
+        {
+          "src": "./comics/bim-seri-2a-lantai-satu/s2a_03.jpg",
+          "label": "Hal. 3"
+        },
+        {
+          "src": "./comics/bim-seri-2a-lantai-satu/s2a_04.jpg",
+          "label": "Hal. 4"
+        },
+        {
+          "src": "./comics/bim-seri-2a-lantai-satu/s2a_05.jpg",
+          "label": "Hal. 5"
+        },
+        {
+          "src": "./comics/bim-seri-2a-lantai-satu/s2a_06.jpg",
+          "label": "Hal. 6"
+        }
+      ]
+    },
+    {
+      "id": "bim-seri-2b-lantai-dua",
+      "title": "Misi Naik Level Dua: Dari Tangga ke Rendering! (Seri 2B)",
+      "subtitle": "Seri 2B • Arsitektur Bertingkat",
+      "author": "Studio Komik Vokasi",
+      "category": "Seri Komik BIM",
+      "tags": [
+        "BIM",
+        "Tangga",
+        "Level 2",
+        "Seri 2B"
+      ],
+      "direction": "ltr",
+      "defaultMode": "flip",
+      "year": "2026",
+      "accent": "#8B5CF6",
+      "description": "Naik ke lantai dua: membuat tangga dan Shaft Opening, menyalin denah antar level, menempatkan kolom dasar, hingga render awal.",
+      "cover": "./comics/bim-seri-2b-lantai-dua/s2b_01.jpg",
+      "pages": [
+        {
+          "src": "./comics/bim-seri-2b-lantai-dua/s2b_01.jpg",
+          "label": "Hal. 1"
+        },
+        {
+          "src": "./comics/bim-seri-2b-lantai-dua/s2b_02.jpg",
+          "label": "Hal. 2"
+        },
+        {
+          "src": "./comics/bim-seri-2b-lantai-dua/s2b_03.jpg",
+          "label": "Hal. 3"
+        },
+        {
+          "src": "./comics/bim-seri-2b-lantai-dua/s2b_04.jpg",
+          "label": "Hal. 4"
+        },
+        {
+          "src": "./comics/bim-seri-2b-lantai-dua/s2b_05.jpg",
+          "label": "Hal. 5"
+        },
+        {
+          "src": "./comics/bim-seri-2b-lantai-dua/s2b_06.jpg",
+          "label": "Hal. 6"
+        }
+      ]
+    },
+    {
+      "id": "bim-seri-3-operasi-struktur",
+      "title": "Tulang Baja & Benturan Grid: Operasi Struktur! (Seri 3)",
+      "subtitle": "Seri 3 • Struktur Bangunan BIM",
+      "author": "Studio Komik Vokasi",
+      "category": "Seri Komik BIM",
+      "tags": [
+        "BIM",
+        "Struktur",
+        "SNI 2847",
+        "Seri 3"
+      ],
+      "direction": "ltr",
+      "defaultMode": "flip",
+      "year": "2026",
+      "accent": "#F97316",
+      "description": "Mempelajari aliran beban bangunan, pondasi menerus & telapak, Copy/Monitor struktur-arsitektur, serta gambar kerja struktural.",
+      "cover": "./comics/bim-seri-3-operasi-struktur/s3_01.jpg",
+      "pages": [
+        {
+          "src": "./comics/bim-seri-3-operasi-struktur/s3_01.jpg",
+          "label": "Hal. 1"
+        },
+        {
+          "src": "./comics/bim-seri-3-operasi-struktur/s3_02.jpg",
+          "label": "Hal. 2"
+        },
+        {
+          "src": "./comics/bim-seri-3-operasi-struktur/s3_03.jpg",
+          "label": "Hal. 3"
+        },
+        {
+          "src": "./comics/bim-seri-3-operasi-struktur/s3_04.jpg",
+          "label": "Hal. 4"
+        },
+        {
+          "src": "./comics/bim-seri-3-operasi-struktur/s3_05.jpg",
+          "label": "Hal. 5"
+        },
+        {
+          "src": "./comics/bim-seri-3-operasi-struktur/s3_06.jpg",
+          "label": "Hal. 6"
+        },
+        {
+          "src": "./comics/bim-seri-3-operasi-struktur/s3_07.jpg",
+          "label": "Hal. 7"
+        },
+        {
+          "src": "./comics/bim-seri-3-operasi-struktur/s3_08.jpg",
+          "label": "Hal. 8"
+        }
+      ]
+    },
+    {
+      "id": "bim-seri-4-interior-eksterior",
+      "title": "Tragedi Parket Kamar Mandi & Pesona Fasad! (Seri 4)",
+      "subtitle": "Seri 4 • Interior & Eksterior BIM",
+      "author": "Studio Komik Vokasi",
+      "category": "Seri Komik BIM",
+      "tags": [
+        "BIM",
+        "Interior",
+        "Fasad",
+        "Seri 4"
+      ],
+      "direction": "ltr",
+      "defaultMode": "flip",
+      "year": "2026",
+      "accent": "#10B981",
+      "description": "Memilih material sesuai fungsi ruang, menata furnitur ergonomis, mendesain fasad & railing aman, serta mengatur sudut kamera Eye Level.",
+      "cover": "./comics/bim-seri-4-interior-eksterior/s4_01.jpg",
+      "pages": [
+        {
+          "src": "./comics/bim-seri-4-interior-eksterior/s4_01.jpg",
+          "label": "Hal. 1"
+        },
+        {
+          "src": "./comics/bim-seri-4-interior-eksterior/s4_02.jpg",
+          "label": "Hal. 2"
+        },
+        {
+          "src": "./comics/bim-seri-4-interior-eksterior/s4_03.jpg",
+          "label": "Hal. 3"
+        },
+        {
+          "src": "./comics/bim-seri-4-interior-eksterior/s4_04.jpg",
+          "label": "Hal. 4"
+        },
+        {
+          "src": "./comics/bim-seri-4-interior-eksterior/s4_05.jpg",
+          "label": "Hal. 5"
+        },
+        {
+          "src": "./comics/bim-seri-4-interior-eksterior/s4_06.jpg",
+          "label": "Hal. 6"
+        }
+      ]
+    },
+    {
+      "id": "bim-seri-5a-cahaya-render",
+      "title": "Sihir Cahaya & Render Real-Time! (Seri 5A)",
+      "subtitle": "Seri 5A • Visualisasi Informatif Kelas XII",
+      "author": "Studio Komik Vokasi",
+      "category": "Seri Komik BIM",
+      "tags": [
+        "BIM",
+        "Lighting",
+        "Rendering",
+        "Seri 5A"
+      ],
+      "direction": "ltr",
+      "defaultMode": "flip",
+      "year": "2026",
+      "accent": "#EAB308",
+      "description": "Menguasai Material Appearance vs Graphics, Sun Path & pencahayaan buatan, komposisi kamera, dan rendering real-time untuk klien.",
+      "cover": "./comics/bim-seri-5a-cahaya-render/s5a_01.jpg",
+      "pages": [
+        {
+          "src": "./comics/bim-seri-5a-cahaya-render/s5a_01.jpg",
+          "label": "Hal. 1"
+        },
+        {
+          "src": "./comics/bim-seri-5a-cahaya-render/s5a_02.jpg",
+          "label": "Hal. 2"
+        },
+        {
+          "src": "./comics/bim-seri-5a-cahaya-render/s5a_03.jpg",
+          "label": "Hal. 3"
+        },
+        {
+          "src": "./comics/bim-seri-5a-cahaya-render/s5a_04.jpg",
+          "label": "Hal. 4"
+        },
+        {
+          "src": "./comics/bim-seri-5a-cahaya-render/s5a_05.jpg",
+          "label": "Hal. 5"
+        },
+        {
+          "src": "./comics/bim-seri-5a-cahaya-render/s5a_06.jpg",
+          "label": "Hal. 6"
+        }
+      ]
+    },
+    {
+      "id": "bim-seri-5b-pameran-bim",
+      "title": "Dokumen Sakti, Walkthrough & Taklukkan Klien! (Seri 5B)",
+      "subtitle": "Seri 5B • Finalisasi & Pameran BIM",
+      "author": "Studio Komik Vokasi",
+      "category": "Seri Komik BIM",
+      "tags": [
+        "BIM",
+        "Schedule",
+        "Walkthrough",
+        "Seri 5B"
+      ],
+      "direction": "ltr",
+      "defaultMode": "flip",
+      "year": "2026",
+      "accent": "#EC4899",
+      "description": "Finalisasi proyek BIM: menyusun Sheet & Titleblock, menghitung volume Door & Window Schedule otomatis, video Walkthrough, hingga pameran!",
+      "cover": "./comics/bim-seri-5b-pameran-bim/s5b_01.jpg",
+      "pages": [
+        {
+          "src": "./comics/bim-seri-5b-pameran-bim/s5b_01.jpg",
+          "label": "Hal. 1"
+        },
+        {
+          "src": "./comics/bim-seri-5b-pameran-bim/s5b_02.jpg",
+          "label": "Hal. 2"
+        },
+        {
+          "src": "./comics/bim-seri-5b-pameran-bim/s5b_03.jpg",
+          "label": "Hal. 3"
+        },
+        {
+          "src": "./comics/bim-seri-5b-pameran-bim/s5b_04.jpg",
+          "label": "Hal. 4"
+        },
+        {
+          "src": "./comics/bim-seri-5b-pameran-bim/s5b_05.jpg",
+          "label": "Hal. 5"
+        },
+        {
+          "src": "./comics/bim-seri-5b-pameran-bim/s5b_06.jpg",
+          "label": "Hal. 6"
         }
       ]
     },
